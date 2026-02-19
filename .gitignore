@@ -1,0 +1,17 @@
+*.class
+
+build/
+dist/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+nbproject/private/
+nbproject/build-impl.xml
+
+*.log
+
+*.tmp
+
+.DS_Store
+Thumbs.db
